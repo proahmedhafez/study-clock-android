@@ -1,12 +1,12 @@
-# الساعة — أول نسخة (Flutter) · Saa Clock — first build (Flutter)
+# Study Clock — نسخة الأندرويد (النسخة الأولى بـFlutter) · Study Clock — Android (first build, Flutter)
 
 دي أول نسخة من تطبيق «الساعة»: تطبيق ساعة مكتب ومذاكرة، اتعمل في ٢ ديسمبر ٢٠٢٦ بـ Flutter (أندرويد وويندوز من كود واحد). الريبو ده محفوظ كأرشيف للمرجع.
 
-التطبيق الحالي اللي بيتطور وبيتوزع بقى نسخة Electron لويندوز: **[proahmedhafez/saa-clock](https://github.com/proahmedhafez/saa-clock)** — ١٨ وش ساعة، بومودورو، أصوات تركيز، مواد، عدّاد امتحان.
+التطبيق الحالي اللي بيتطور وبيتوزع بقى نسخة Electron لويندوز: **[proahmedhafez/study-clock-windows](https://github.com/proahmedhafez/study-clock-windows)** — ١٨ وش ساعة، بومودورو، أصوات تركيز، مواد، عدّاد امتحان.
 
 The first build of الساعة (Saa Clock), a desk and focus clock, made on December 2, 2026 with Flutter for Android and Windows from one codebase. This repo is kept as an archive.
 
-The current app is the Electron build in **[proahmedhafez/saa-clock](https://github.com/proahmedhafez/saa-clock)**.
+The current app is the Electron build in **[proahmedhafez/study-clock-windows](https://github.com/proahmedhafez/study-clock-windows)**.
 
 ## اللي جوه الريبو · What's here
 
